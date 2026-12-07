@@ -1,0 +1,8 @@
+{
+  "name": "CareerPulse - AI Resume & Job Match Analyzer",
+  "description": "Executive AI resume and job description match analyzer with client-side PDF parsing, structured skill gap scoring, and automatic CareerPulse database synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
